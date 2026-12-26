@@ -1,0 +1,15 @@
+.venv/
+__pycache__/
+*.sqlite3*
+review.csv
+research/intake.csv
+research/survey.csv
+.env*
+.vercel/
+*.log
+.DS_Store
+*.bundle
+*.zip
+*.sqlite*
+*.db
+private/

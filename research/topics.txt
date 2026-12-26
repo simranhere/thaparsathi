@@ -1,0 +1,30 @@
+Admissions|https://support.thapar.edu/|For admission eligibility or application problems, contact admissions@thapar.edu. Include your programme and entry year.
+admission form,admission deadline,admission criteria,admission documents,branch cutoff,spot round,admission portal,application status,seat allocation,application deadline,admission process,seat confirmation
+ਦਾਖਲਾ ਫਾਰਮ,ਦਾਖਲੇ ਦੀ ਤਾਰੀਖ,ਦਾਖਲੇ ਦੀ ਯੋਗਤਾ,ਦਾਖਲੇ ਦੇ ਕਾਗਜ਼,ਬ੍ਰਾਂਚ ਦੀ ਕੱਟਆਫ,ਖਾਲੀ ਸੀਟਾਂ,ਦਾਖਲਾ ਪੋਰਟਲ,ਅਰਜ਼ੀ ਦੀ ਸਥਿਤੀ,ਸੀਟ ਦੀ ਵੰਡ,ਅਰਜ਼ੀ ਦੀ ਤਾਰੀਖ,ਦਾਖਲਾ ਪ੍ਰਕਿਰਿਆ,ਸੀਟ ਦੀ ਪੁਸ਼ਟੀ
+Fees|https://portal.thapar.edu/students/pages/scholarships|For scholarships, check the scheme and eligibility on the linked page. For charges or receipts, check your current fee notice and contact Accounts.
+semester fees,tuition fee,fee refund,merit scholarship,scholarship list,fee receipt,fee payment,financial aid,fee deadline,scholarship eligibility,fee structure,scholarship renewal
+ਸਮੈਸਟਰ ਫੀਸ,ਟਿਊਸ਼ਨ ਫੀਸ,ਫੀਸ ਵਾਪਸੀ,ਮੈਰਿਟ ਵਜ਼ੀਫ਼ਾ,ਵਜ਼ੀਫ਼ਾ ਸੂਚੀ,ਫੀਸ ਦੀ ਰਸੀਦ,ਫੀਸ ਭੁਗਤਾਨ,ਆਰਥਿਕ ਸਹਾਇਤਾ,ਫੀਸ ਦੀ ਤਾਰੀਖ,ਵਜ਼ੀਫ਼ੇ ਦੀ ਯੋਗਤਾ,ਫੀਸ ਦਾ ਵੇਰਵਾ,ਵਜ਼ੀਫ਼ੇ ਦੀ ਮਿਆਦ
+Hostel|https://campusconnect.thapar.edu/hostels/hostel/apply|Select your year and category in the hostel portal. Check the current notice for charges. For room changes, ask your warden.
+hostel room,hostel allotment,hostel fees,mess menu,hostel application,hostel rules,room change,hostel booking,mess bill,hostel timings,hostel availability,room allocation
+ਹੋਸਟਲ ਕਮਰਾ,ਹੋਸਟਲ ਦੀ ਵੰਡ,ਹੋਸਟਲ ਫੀਸ,ਮੈੱਸ ਦਾ ਖਾਣਾ,ਹੋਸਟਲ ਅਰਜ਼ੀ,ਹੋਸਟਲ ਨਿਯਮ,ਕਮਰੇ ਦੀ ਬਦਲੀ,ਹੋਸਟਲ ਬੁਕਿੰਗ,ਮੈੱਸ ਦਾ ਬਿੱਲ,ਹੋਸਟਲ ਦਾ ਸਮਾਂ,ਹੋਸਟਲ ਦੀ ਉਪਲਬਧਤਾ,ਕਮਰੇ ਦੀ ਵੰਡ
+Exams|https://portal.thapar.edu/|Use the academic calendar for the exam window. Confirm the exact date, room and course code on the latest examination notice.
+MST schedule,EST dates,exam timetable,exam results,supplementary exam,exam seating,exam registration,MST dates,exam rechecking,exam pattern,MST start date,exam hall
+ਪੇਪਰਾਂ ਦਾ ਸਮਾਂ,ਅੰਤਿਮ ਪ੍ਰੀਖਿਆ,ਪ੍ਰੀਖਿਆ ਸੂਚੀ,ਪੇਪਰਾਂ ਦਾ ਨਤੀਜਾ,ਸਪਲੀਮੈਂਟਰੀ ਪੇਪਰ,ਪ੍ਰੀਖਿਆ ਸੀਟ,ਪ੍ਰੀਖਿਆ ਰਜਿਸਟ੍ਰੇਸ਼ਨ,ਪੇਪਰਾਂ ਦੀ ਤਾਰੀਖ,ਪੇਪਰ ਦੀ ਮੁੜ ਜਾਂਚ,ਪੇਪਰ ਦਾ ਢੰਗ,ਪ੍ਰੀਖਿਆ ਦੀ ਤਾਰੀਖ,ਪ੍ਰੀਖਿਆ ਕੇਂਦਰ
+Placements|https://www.thapar.edu/placements|Check the CILP placement page. For eligibility, use the specific company notice for your batch, branch and CGPA.
+placement drive,internship offer,placement eligibility,placement package,company shortlist,placement registration,internship deadline,campus recruitment,placement statistics,internship stipend,placement policy,internship selection
+ਪਲੇਸਮੈਂਟ ਡਰਾਈਵ,ਇੰਟਰਨਸ਼ਿਪ ਦੀ ਪੇਸ਼ਕਸ਼,ਪਲੇਸਮੈਂਟ ਯੋਗਤਾ,ਤਨਖਾਹ ਪੈਕੇਜ,ਕੰਪਨੀ ਦੀ ਸੂਚੀ,ਪਲੇਸਮੈਂਟ ਰਜਿਸਟ੍ਰੇਸ਼ਨ,ਇੰਟਰਨਸ਼ਿਪ ਦੀ ਤਾਰੀਖ,ਕੈਂਪਸ ਭਰਤੀ,ਪਲੇਸਮੈਂਟ ਅੰਕੜੇ,ਇੰਟਰਨਸ਼ਿਪ ਭੱਤਾ,ਪਲੇਸਮੈਂਟ ਨਿਯਮ,ਇੰਟਰਨਸ਼ਿਪ ਚੋਣ
+Attendance|https://som.thapar.edu/images/pdf/AcademicRegulations.pdf|Check attendance course by course. Report missing entries to the instructor and confirm eligibility with academic affairs under your applicable regulations.
+attendance shortage,attendance limit,medical leave,attendance percentage,attendance correction,low attendance,attendance record,attendance policy,absent marking,attendance relaxation,minimum attendance,missed classes
+ਹਾਜ਼ਰੀ ਦੀ ਘਾਟ,ਹਾਜ਼ਰੀ ਹੱਦ,ਮੈਡੀਕਲ ਛੁੱਟੀ,ਹਾਜ਼ਰੀ ਪ੍ਰਤੀਸ਼ਤ,ਹਾਜ਼ਰੀ ਸੁਧਾਰ,ਘੱਟ ਹਾਜ਼ਰੀ,ਹਾਜ਼ਰੀ ਰਿਕਾਰਡ,ਹਾਜ਼ਰੀ ਨਿਯਮ,ਗੈਰਹਾਜ਼ਰੀ,ਹਾਜ਼ਰੀ ਛੋਟ,ਜ਼ਰੂਰੀ ਹਾਜ਼ਰੀ,ਛੁੱਟੀਆਂ ਕਲਾਸਾਂ
+Academics|https://portal.thapar.edu/|Find the timetable for your semester and batch. Check elective and credit requirements with your department before registration.
+class timetable,course credits,elective selection,course registration,semester syllabus,academic calendar,CGPA calculation,course withdrawal,lab timetable,course syllabus,elective registration,credit transfer
+ਕਲਾਸ ਦਾ ਸਮਾਂ,ਕੋਰਸ ਕ੍ਰੈਡਿਟ,ਵਿਸ਼ੇ ਦੀ ਚੋਣ,ਕੋਰਸ ਰਜਿਸਟ੍ਰੇਸ਼ਨ,ਸਮੈਸਟਰ ਸਿਲੇਬਸ,ਅਕਾਦਮਿਕ ਕੈਲੰਡਰ,ਸੀਜੀਪੀਏ ਦੀ ਗਣਨਾ,ਕੋਰਸ ਦੀ ਵਾਪਸੀ,ਲੈਬ ਸਮਾਂ,ਕੋਰਸ ਸਿਲੇਬਸ,ਵਿਸ਼ੇ ਦੀ ਰਜਿਸਟ੍ਰੇਸ਼ਨ,ਕ੍ਰੈਡਿਟ ਬਦਲੀ
+Library|https://cl.thapar.edu/|Use Book Search for catalogue availability or Remote Access for online resources. Confirm borrowing limits and opening hours with the library.
+library timing,book return,library card,book renewal,library fine,library access,book search,library holidays,digital library,book issue,library hours,book reservation
+ਲਾਇਬ੍ਰੇਰੀ ਦਾ ਸਮਾਂ,ਕਿਤਾਬ ਵਾਪਸੀ,ਲਾਇਬ੍ਰੇਰੀ ਕਾਰਡ,ਕਿਤਾਬ ਦੀ ਮਿਆਦ,ਲਾਇਬ੍ਰੇਰੀ ਜੁਰਮਾਨਾ,ਲਾਇਬ੍ਰੇਰੀ ਦਾਖਲਾ,ਕਿਤਾਬ ਦੀ ਖੋਜ,ਲਾਇਬ੍ਰੇਰੀ ਛੁੱਟੀਆਂ,ਡਿਜੀਟਲ ਲਾਇਬ੍ਰੇਰੀ,ਕਿਤਾਬ ਲੈਣੀ,ਲਾਇਬ੍ਰੇਰੀ ਸਮਾਂ,ਕਿਤਾਬ ਬੁਕਿੰਗ
+Societies|https://thapar.edu/students/pages/student-societies|Check the clubs directory and follow the relevant society’s recruitment or event notice. Student Affairs coordinates society activities.
+society recruitment,club registration,cultural fest,society interview,technical clubs,club membership,student societies,fest dates,club events,society selection,club auditions,society events
+ਸੁਸਾਇਟੀ ਭਰਤੀ,ਕਲੱਬ ਰਜਿਸਟ੍ਰੇਸ਼ਨ,ਸੱਭਿਆਚਾਰਕ ਮੇਲਾ,ਸੁਸਾਇਟੀ ਇੰਟਰਵਿਊ,ਤਕਨੀਕੀ ਕਲੱਬ,ਕਲੱਬ ਮੈਂਬਰਸ਼ਿਪ,ਵਿਦਿਆਰਥੀ ਸੁਸਾਇਟੀਆਂ,ਮੇਲੇ ਦੀ ਤਾਰੀਖ,ਕਲੱਬ ਸਮਾਗਮ,ਸੁਸਾਇਟੀ ਚੋਣ,ਕਲੱਬ ਆਡੀਸ਼ਨ,ਸੁਸਾਇਟੀ ਸਮਾਗਮ
+Support|https://www.thapar.edu/students/pages/counseling-services|TICC offers individual counselling and informal conversations through Let’s Talk. Use the service page to explore options. Please keep personal details out of this demo.
+TICC appointment,counselling session,stress support,mental health,counsellor contact,peer support,TICC services,counselling hours,anxiety support,student counselling,TICC contact,counselling booking
+ਟੀਆਈਸੀਸੀ ਮੁਲਾਕਾਤ,ਕਾਊਂਸਲਿੰਗ ਸੈਸ਼ਨ,ਤਣਾਅ ਲਈ ਮਦਦ,ਮਾਨਸਿਕ ਸਿਹਤ,ਸਲਾਹਕਾਰ ਦਾ ਸੰਪਰਕ,ਸਾਥੀਆਂ ਦੀ ਮਦਦ,ਟੀਆਈਸੀਸੀ ਸੇਵਾਵਾਂ,ਕਾਊਂਸਲਿੰਗ ਸਮਾਂ,ਚਿੰਤਾ ਲਈ ਮਦਦ,ਵਿਦਿਆਰਥੀ ਕਾਊਂਸਲਿੰਗ,ਟੀਆਈਸੀਸੀ ਸੰਪਰਕ,ਕਾਊਂਸਲਿੰਗ ਬੁਕਿੰਗ

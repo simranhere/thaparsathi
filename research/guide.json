@@ -1,0 +1,42 @@
+{
+  "Admissions": [
+    "https://support.thapar.edu/",
+    "For admission eligibility or application problems, contact admissions@thapar.edu. Include your programme and entry year."
+  ],
+  "Fees": [
+    "https://portal.thapar.edu/students/pages/scholarships",
+    "For scholarships, check the scheme and eligibility on the linked page. For charges or receipts, check your current fee notice and contact Accounts."
+  ],
+  "Hostel": [
+    "https://campusconnect.thapar.edu/hostels/hostel/apply",
+    "Select your year and category in the hostel portal. Check the current notice for charges. For room changes, ask your warden."
+  ],
+  "Exams": [
+    "https://portal.thapar.edu/",
+    "Use the academic calendar for the exam window. Confirm the exact date, room and course code on the latest examination notice."
+  ],
+  "Placements": [
+    "https://www.thapar.edu/placements",
+    "Check the CILP placement page. For eligibility, use the specific company notice for your batch, branch and CGPA."
+  ],
+  "Attendance": [
+    "https://som.thapar.edu/images/pdf/AcademicRegulations.pdf",
+    "Check attendance course by course. Report missing entries to the instructor and confirm eligibility with academic affairs under your applicable regulations."
+  ],
+  "Academics": [
+    "https://portal.thapar.edu/",
+    "Find the timetable for your semester and batch. Check elective and credit requirements with your department before registration."
+  ],
+  "Library": [
+    "https://cl.thapar.edu/",
+    "Use Book Search for catalogue availability or Remote Access for online resources. Confirm borrowing limits and opening hours with the library."
+  ],
+  "Societies": [
+    "https://thapar.edu/students/pages/student-societies",
+    "Check the clubs directory and follow the relevant society’s recruitment or event notice. Student Affairs coordinates society activities."
+  ],
+  "Support": [
+    "https://www.thapar.edu/students/pages/counseling-services",
+    "TICC offers individual counselling and informal conversations through Let’s Talk. Use the service page to explore options. Please keep personal details out of this demo."
+  ]
+}

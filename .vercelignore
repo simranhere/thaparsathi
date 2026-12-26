@@ -1,0 +1,13 @@
+.git
+.github
+.venv
+*.sqlite*
+.env*
+*.db
+review.csv
+private/
+research/*.ipynb
+research/*.html
+research/survey.csv
+research/intake.csv
+*.bundle

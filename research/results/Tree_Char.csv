@@ -1,0 +1,241 @@
+query,label,style,group,predicted
+Tell me about admission process,Admissions,English,Admissions-10,Admissions
+Where can I check admission process?,Admissions,English,Admissions-10,Admissions
+Any update on admission process?,Admissions,English,Admissions-10,Admissions
+I need help with admission process,Admissions,English,Admissions-10,Admissions
+admission process baare dasso,Admissions,Mixed,Admissions-10,Admissions
+admission process da ki scene aa?,Admissions,Mixed,Admissions-10,Admissions
+admission process di info kithon milu?,Admissions,Mixed,Admissions-10,Admissions
+mainu admission process bare daso,Admissions,Mixed,Admissions-10,Admissions
+ਦਾਖਲਾ ਪ੍ਰਕਿਰਿਆ ਬਾਰੇ ਦੱਸੋ,Admissions,Gurmukhi,Admissions-10,Admissions
+ਦਾਖਲਾ ਪ੍ਰਕਿਰਿਆ ਦੀ ਜਾਣਕਾਰੀ ਕਿੱਥੋਂ ਮਿਲੇਗੀ,Admissions,Gurmukhi,Admissions-10,Admissions
+ਦਾਖਲਾ ਪ੍ਰਕਿਰਿਆ ਬਾਰੇ ਕੋਈ ਖ਼ਬਰ ਹੈ?,Admissions,Gurmukhi,Admissions-10,Admissions
+ਮੈਨੂੰ ਦਾਖਲਾ ਪ੍ਰਕਿਰਿਆ ਬਾਰੇ ਜਾਣਨਾ ਹੈ,Admissions,Gurmukhi,Admissions-10,Admissions
+Tell me about seat confirmation,Admissions,English,Admissions-11,Academics
+Where can I check seat confirmation?,Admissions,English,Admissions-11,Hostel
+Any update on seat confirmation?,Admissions,English,Admissions-11,Academics
+I need help with seat confirmation,Admissions,English,Admissions-11,Academics
+seat confirmation baare dasso,Admissions,Mixed,Admissions-11,Academics
+seat confirmation da ki scene aa?,Admissions,Mixed,Admissions-11,Academics
+seat confirmation di info kithon milu?,Admissions,Mixed,Admissions-11,Academics
+mainu seat confirmation bare daso,Admissions,Mixed,Admissions-11,Academics
+ਸੀਟ ਦੀ ਪੁਸ਼ਟੀ ਬਾਰੇ ਦੱਸੋ,Admissions,Gurmukhi,Admissions-11,Academics
+ਸੀਟ ਦੀ ਪੁਸ਼ਟੀ ਦੀ ਜਾਣਕਾਰੀ ਕਿੱਥੋਂ ਮਿਲੇਗੀ,Admissions,Gurmukhi,Admissions-11,Academics
+ਸੀਟ ਦੀ ਪੁਸ਼ਟੀ ਬਾਰੇ ਕੋਈ ਖ਼ਬਰ ਹੈ?,Admissions,Gurmukhi,Admissions-11,Academics
+ਮੈਨੂੰ ਸੀਟ ਦੀ ਪੁਸ਼ਟੀ ਬਾਰੇ ਜਾਣਨਾ ਹੈ,Admissions,Gurmukhi,Admissions-11,Academics
+Tell me about fee structure,Fees,English,Fees-10,Fees
+Where can I check fee structure?,Fees,English,Fees-10,Fees
+Any update on fee structure?,Fees,English,Fees-10,Fees
+I need help with fee structure,Fees,English,Fees-10,Fees
+fee structure baare dasso,Fees,Mixed,Fees-10,Fees
+fee structure da ki scene aa?,Fees,Mixed,Fees-10,Fees
+fee structure di info kithon milu?,Fees,Mixed,Fees-10,Fees
+mainu fee structure bare daso,Fees,Mixed,Fees-10,Fees
+ਫੀਸ ਦਾ ਵੇਰਵਾ ਬਾਰੇ ਦੱਸੋ,Fees,Gurmukhi,Fees-10,Fees
+ਫੀਸ ਦਾ ਵੇਰਵਾ ਦੀ ਜਾਣਕਾਰੀ ਕਿੱਥੋਂ ਮਿਲੇਗੀ,Fees,Gurmukhi,Fees-10,Fees
+ਫੀਸ ਦਾ ਵੇਰਵਾ ਬਾਰੇ ਕੋਈ ਖ਼ਬਰ ਹੈ?,Fees,Gurmukhi,Fees-10,Fees
+ਮੈਨੂੰ ਫੀਸ ਦਾ ਵੇਰਵਾ ਬਾਰੇ ਜਾਣਨਾ ਹੈ,Fees,Gurmukhi,Fees-10,Fees
+Tell me about scholarship renewal,Fees,English,Fees-11,Fees
+Where can I check scholarship renewal?,Fees,English,Fees-11,Fees
+Any update on scholarship renewal?,Fees,English,Fees-11,Fees
+I need help with scholarship renewal,Fees,English,Fees-11,Fees
+scholarship renewal baare dasso,Fees,Mixed,Fees-11,Fees
+scholarship renewal da ki scene aa?,Fees,Mixed,Fees-11,Fees
+scholarship renewal di info kithon milu?,Fees,Mixed,Fees-11,Fees
+mainu scholarship renewal bare daso,Fees,Mixed,Fees-11,Fees
+ਵਜ਼ੀਫ਼ੇ ਦੀ ਮਿਆਦ ਬਾਰੇ ਦੱਸੋ,Fees,Gurmukhi,Fees-11,Academics
+ਵਜ਼ੀਫ਼ੇ ਦੀ ਮਿਆਦ ਦੀ ਜਾਣਕਾਰੀ ਕਿੱਥੋਂ ਮਿਲੇਗੀ,Fees,Gurmukhi,Fees-11,Academics
+ਵਜ਼ੀਫ਼ੇ ਦੀ ਮਿਆਦ ਬਾਰੇ ਕੋਈ ਖ਼ਬਰ ਹੈ?,Fees,Gurmukhi,Fees-11,Academics
+ਮੈਨੂੰ ਵਜ਼ੀਫ਼ੇ ਦੀ ਮਿਆਦ ਬਾਰੇ ਜਾਣਨਾ ਹੈ,Fees,Gurmukhi,Fees-11,Academics
+Tell me about hostel availability,Hostel,English,Hostel-10,Hostel
+Where can I check hostel availability?,Hostel,English,Hostel-10,Hostel
+Any update on hostel availability?,Hostel,English,Hostel-10,Hostel
+I need help with hostel availability,Hostel,English,Hostel-10,Hostel
+hostel availability baare dasso,Hostel,Mixed,Hostel-10,Hostel
+hostel availability da ki scene aa?,Hostel,Mixed,Hostel-10,Hostel
+hostel availability di info kithon milu?,Hostel,Mixed,Hostel-10,Hostel
+mainu hostel availability bare daso,Hostel,Mixed,Hostel-10,Hostel
+ਹੋਸਟਲ ਦੀ ਉਪਲਬਧਤਾ ਬਾਰੇ ਦੱਸੋ,Hostel,Gurmukhi,Hostel-10,Hostel
+ਹੋਸਟਲ ਦੀ ਉਪਲਬਧਤਾ ਦੀ ਜਾਣਕਾਰੀ ਕਿੱਥੋਂ ਮਿਲੇਗੀ,Hostel,Gurmukhi,Hostel-10,Hostel
+ਹੋਸਟਲ ਦੀ ਉਪਲਬਧਤਾ ਬਾਰੇ ਕੋਈ ਖ਼ਬਰ ਹੈ?,Hostel,Gurmukhi,Hostel-10,Hostel
+ਮੈਨੂੰ ਹੋਸਟਲ ਦੀ ਉਪਲਬਧਤਾ ਬਾਰੇ ਜਾਣਨਾ ਹੈ,Hostel,Gurmukhi,Hostel-10,Hostel
+Tell me about room allocation,Hostel,English,Hostel-11,Admissions
+Where can I check room allocation?,Hostel,English,Hostel-11,Hostel
+Any update on room allocation?,Hostel,English,Hostel-11,Admissions
+I need help with room allocation,Hostel,English,Hostel-11,Admissions
+room allocation baare dasso,Hostel,Mixed,Hostel-11,Admissions
+room allocation da ki scene aa?,Hostel,Mixed,Hostel-11,Admissions
+room allocation di info kithon milu?,Hostel,Mixed,Hostel-11,Admissions
+mainu room allocation bare daso,Hostel,Mixed,Hostel-11,Admissions
+ਕਮਰੇ ਦੀ ਵੰਡ ਬਾਰੇ ਦੱਸੋ,Hostel,Gurmukhi,Hostel-11,Hostel
+ਕਮਰੇ ਦੀ ਵੰਡ ਦੀ ਜਾਣਕਾਰੀ ਕਿੱਥੋਂ ਮਿਲੇਗੀ,Hostel,Gurmukhi,Hostel-11,Hostel
+ਕਮਰੇ ਦੀ ਵੰਡ ਬਾਰੇ ਕੋਈ ਖ਼ਬਰ ਹੈ?,Hostel,Gurmukhi,Hostel-11,Hostel
+ਮੈਨੂੰ ਕਮਰੇ ਦੀ ਵੰਡ ਬਾਰੇ ਜਾਣਨਾ ਹੈ,Hostel,Gurmukhi,Hostel-11,Hostel
+Tell me about MST start date,Exams,English,Exams-10,Exams
+Where can I check MST start date?,Exams,English,Exams-10,Exams
+Any update on MST start date?,Exams,English,Exams-10,Exams
+I need help with MST start date,Exams,English,Exams-10,Exams
+MST start date baare dasso,Exams,Mixed,Exams-10,Exams
+MST start date da ki scene aa?,Exams,Mixed,Exams-10,Exams
+MST start date di info kithon milu?,Exams,Mixed,Exams-10,Exams
+mainu MST start date bare daso,Exams,Mixed,Exams-10,Exams
+ਪ੍ਰੀਖਿਆ ਦੀ ਤਾਰੀਖ ਬਾਰੇ ਦੱਸੋ,Exams,Gurmukhi,Exams-10,Exams
+ਪ੍ਰੀਖਿਆ ਦੀ ਤਾਰੀਖ ਦੀ ਜਾਣਕਾਰੀ ਕਿੱਥੋਂ ਮਿਲੇਗੀ,Exams,Gurmukhi,Exams-10,Exams
+ਪ੍ਰੀਖਿਆ ਦੀ ਤਾਰੀਖ ਬਾਰੇ ਕੋਈ ਖ਼ਬਰ ਹੈ?,Exams,Gurmukhi,Exams-10,Exams
+ਮੈਨੂੰ ਪ੍ਰੀਖਿਆ ਦੀ ਤਾਰੀਖ ਬਾਰੇ ਜਾਣਨਾ ਹੈ,Exams,Gurmukhi,Exams-10,Exams
+Tell me about exam hall,Exams,English,Exams-11,Exams
+Where can I check exam hall?,Exams,English,Exams-11,Exams
+Any update on exam hall?,Exams,English,Exams-11,Exams
+I need help with exam hall,Exams,English,Exams-11,Exams
+exam hall baare dasso,Exams,Mixed,Exams-11,Exams
+exam hall da ki scene aa?,Exams,Mixed,Exams-11,Exams
+exam hall di info kithon milu?,Exams,Mixed,Exams-11,Exams
+mainu exam hall bare daso,Exams,Mixed,Exams-11,Exams
+ਪ੍ਰੀਖਿਆ ਕੇਂਦਰ ਬਾਰੇ ਦੱਸੋ,Exams,Gurmukhi,Exams-11,Exams
+ਪ੍ਰੀਖਿਆ ਕੇਂਦਰ ਦੀ ਜਾਣਕਾਰੀ ਕਿੱਥੋਂ ਮਿਲੇਗੀ,Exams,Gurmukhi,Exams-11,Exams
+ਪ੍ਰੀਖਿਆ ਕੇਂਦਰ ਬਾਰੇ ਕੋਈ ਖ਼ਬਰ ਹੈ?,Exams,Gurmukhi,Exams-11,Exams
+ਮੈਨੂੰ ਪ੍ਰੀਖਿਆ ਕੇਂਦਰ ਬਾਰੇ ਜਾਣਨਾ ਹੈ,Exams,Gurmukhi,Exams-11,Exams
+Tell me about placement policy,Placements,English,Placements-10,Placements
+Where can I check placement policy?,Placements,English,Placements-10,Placements
+Any update on placement policy?,Placements,English,Placements-10,Placements
+I need help with placement policy,Placements,English,Placements-10,Placements
+placement policy baare dasso,Placements,Mixed,Placements-10,Placements
+placement policy da ki scene aa?,Placements,Mixed,Placements-10,Placements
+placement policy di info kithon milu?,Placements,Mixed,Placements-10,Placements
+mainu placement policy bare daso,Placements,Mixed,Placements-10,Placements
+ਪਲੇਸਮੈਂਟ ਨਿਯਮ ਬਾਰੇ ਦੱਸੋ,Placements,Gurmukhi,Placements-10,Placements
+ਪਲੇਸਮੈਂਟ ਨਿਯਮ ਦੀ ਜਾਣਕਾਰੀ ਕਿੱਥੋਂ ਮਿਲੇਗੀ,Placements,Gurmukhi,Placements-10,Placements
+ਪਲੇਸਮੈਂਟ ਨਿਯਮ ਬਾਰੇ ਕੋਈ ਖ਼ਬਰ ਹੈ?,Placements,Gurmukhi,Placements-10,Placements
+ਮੈਨੂੰ ਪਲੇਸਮੈਂਟ ਨਿਯਮ ਬਾਰੇ ਜਾਣਨਾ ਹੈ,Placements,Gurmukhi,Placements-10,Placements
+Tell me about internship selection,Placements,English,Placements-11,Placements
+Where can I check internship selection?,Placements,English,Placements-11,Placements
+Any update on internship selection?,Placements,English,Placements-11,Placements
+I need help with internship selection,Placements,English,Placements-11,Placements
+internship selection baare dasso,Placements,Mixed,Placements-11,Placements
+internship selection da ki scene aa?,Placements,Mixed,Placements-11,Placements
+internship selection di info kithon milu?,Placements,Mixed,Placements-11,Placements
+mainu internship selection bare daso,Placements,Mixed,Placements-11,Placements
+ਇੰਟਰਨਸ਼ਿਪ ਚੋਣ ਬਾਰੇ ਦੱਸੋ,Placements,Gurmukhi,Placements-11,Placements
+ਇੰਟਰਨਸ਼ਿਪ ਚੋਣ ਦੀ ਜਾਣਕਾਰੀ ਕਿੱਥੋਂ ਮਿਲੇਗੀ,Placements,Gurmukhi,Placements-11,Placements
+ਇੰਟਰਨਸ਼ਿਪ ਚੋਣ ਬਾਰੇ ਕੋਈ ਖ਼ਬਰ ਹੈ?,Placements,Gurmukhi,Placements-11,Placements
+ਮੈਨੂੰ ਇੰਟਰਨਸ਼ਿਪ ਚੋਣ ਬਾਰੇ ਜਾਣਨਾ ਹੈ,Placements,Gurmukhi,Placements-11,Placements
+Tell me about minimum attendance,Attendance,English,Attendance-10,Attendance
+Where can I check minimum attendance?,Attendance,English,Attendance-10,Attendance
+Any update on minimum attendance?,Attendance,English,Attendance-10,Attendance
+I need help with minimum attendance,Attendance,English,Attendance-10,Attendance
+minimum attendance baare dasso,Attendance,Mixed,Attendance-10,Attendance
+minimum attendance da ki scene aa?,Attendance,Mixed,Attendance-10,Attendance
+minimum attendance di info kithon milu?,Attendance,Mixed,Attendance-10,Attendance
+mainu minimum attendance bare daso,Attendance,Mixed,Attendance-10,Attendance
+ਜ਼ਰੂਰੀ ਹਾਜ਼ਰੀ ਬਾਰੇ ਦੱਸੋ,Attendance,Gurmukhi,Attendance-10,Attendance
+ਜ਼ਰੂਰੀ ਹਾਜ਼ਰੀ ਦੀ ਜਾਣਕਾਰੀ ਕਿੱਥੋਂ ਮਿਲੇਗੀ,Attendance,Gurmukhi,Attendance-10,Attendance
+ਜ਼ਰੂਰੀ ਹਾਜ਼ਰੀ ਬਾਰੇ ਕੋਈ ਖ਼ਬਰ ਹੈ?,Attendance,Gurmukhi,Attendance-10,Attendance
+ਮੈਨੂੰ ਜ਼ਰੂਰੀ ਹਾਜ਼ਰੀ ਬਾਰੇ ਜਾਣਨਾ ਹੈ,Attendance,Gurmukhi,Attendance-10,Attendance
+Tell me about missed classes,Attendance,English,Attendance-11,Support
+Where can I check missed classes?,Attendance,English,Attendance-11,Hostel
+Any update on missed classes?,Attendance,English,Attendance-11,Admissions
+I need help with missed classes,Attendance,English,Attendance-11,Support
+missed classes baare dasso,Attendance,Mixed,Attendance-11,Support
+missed classes da ki scene aa?,Attendance,Mixed,Attendance-11,Support
+missed classes di info kithon milu?,Attendance,Mixed,Attendance-11,Admissions
+mainu missed classes bare daso,Attendance,Mixed,Attendance-11,Support
+ਛੁੱਟੀਆਂ ਕਲਾਸਾਂ ਬਾਰੇ ਦੱਸੋ,Attendance,Gurmukhi,Attendance-11,Attendance
+ਛੁੱਟੀਆਂ ਕਲਾਸਾਂ ਦੀ ਜਾਣਕਾਰੀ ਕਿੱਥੋਂ ਮਿਲੇਗੀ,Attendance,Gurmukhi,Attendance-11,Attendance
+ਛੁੱਟੀਆਂ ਕਲਾਸਾਂ ਬਾਰੇ ਕੋਈ ਖ਼ਬਰ ਹੈ?,Attendance,Gurmukhi,Attendance-11,Attendance
+ਮੈਨੂੰ ਛੁੱਟੀਆਂ ਕਲਾਸਾਂ ਬਾਰੇ ਜਾਣਨਾ ਹੈ,Attendance,Gurmukhi,Attendance-11,Attendance
+Tell me about elective registration,Academics,English,Academics-10,Admissions
+Where can I check elective registration?,Academics,English,Academics-10,Support
+Any update on elective registration?,Academics,English,Academics-10,Admissions
+I need help with elective registration,Academics,English,Academics-10,Support
+elective registration baare dasso,Academics,Mixed,Academics-10,Admissions
+elective registration da ki scene aa?,Academics,Mixed,Academics-10,Admissions
+elective registration di info kithon milu?,Academics,Mixed,Academics-10,Admissions
+mainu elective registration bare daso,Academics,Mixed,Academics-10,Support
+ਵਿਸ਼ੇ ਦੀ ਰਜਿਸਟ੍ਰੇਸ਼ਨ ਬਾਰੇ ਦੱਸੋ,Academics,Gurmukhi,Academics-10,Academics
+ਵਿਸ਼ੇ ਦੀ ਰਜਿਸਟ੍ਰੇਸ਼ਨ ਦੀ ਜਾਣਕਾਰੀ ਕਿੱਥੋਂ ਮਿਲੇਗੀ,Academics,Gurmukhi,Academics-10,Academics
+ਵਿਸ਼ੇ ਦੀ ਰਜਿਸਟ੍ਰੇਸ਼ਨ ਬਾਰੇ ਕੋਈ ਖ਼ਬਰ ਹੈ?,Academics,Gurmukhi,Academics-10,Support
+ਮੈਨੂੰ ਵਿਸ਼ੇ ਦੀ ਰਜਿਸਟ੍ਰੇਸ਼ਨ ਬਾਰੇ ਜਾਣਨਾ ਹੈ,Academics,Gurmukhi,Academics-10,Support
+Tell me about credit transfer,Academics,English,Academics-11,Support
+Where can I check credit transfer?,Academics,English,Academics-11,Hostel
+Any update on credit transfer?,Academics,English,Academics-11,Admissions
+I need help with credit transfer,Academics,English,Academics-11,Support
+credit transfer baare dasso,Academics,Mixed,Academics-11,Support
+credit transfer da ki scene aa?,Academics,Mixed,Academics-11,Support
+credit transfer di info kithon milu?,Academics,Mixed,Academics-11,Admissions
+mainu credit transfer bare daso,Academics,Mixed,Academics-11,Support
+ਕ੍ਰੈਡਿਟ ਬਦਲੀ ਬਾਰੇ ਦੱਸੋ,Academics,Gurmukhi,Academics-11,Support
+ਕ੍ਰੈਡਿਟ ਬਦਲੀ ਦੀ ਜਾਣਕਾਰੀ ਕਿੱਥੋਂ ਮਿਲੇਗੀ,Academics,Gurmukhi,Academics-11,Support
+ਕ੍ਰੈਡਿਟ ਬਦਲੀ ਬਾਰੇ ਕੋਈ ਖ਼ਬਰ ਹੈ?,Academics,Gurmukhi,Academics-11,Support
+ਮੈਨੂੰ ਕ੍ਰੈਡਿਟ ਬਦਲੀ ਬਾਰੇ ਜਾਣਨਾ ਹੈ,Academics,Gurmukhi,Academics-11,Support
+Tell me about library hours,Library,English,Library-10,Library
+Where can I check library hours?,Library,English,Library-10,Library
+Any update on library hours?,Library,English,Library-10,Library
+I need help with library hours,Library,English,Library-10,Library
+library hours baare dasso,Library,Mixed,Library-10,Library
+library hours da ki scene aa?,Library,Mixed,Library-10,Library
+library hours di info kithon milu?,Library,Mixed,Library-10,Library
+mainu library hours bare daso,Library,Mixed,Library-10,Library
+ਲਾਇਬ੍ਰੇਰੀ ਸਮਾਂ ਬਾਰੇ ਦੱਸੋ,Library,Gurmukhi,Library-10,Library
+ਲਾਇਬ੍ਰੇਰੀ ਸਮਾਂ ਦੀ ਜਾਣਕਾਰੀ ਕਿੱਥੋਂ ਮਿਲੇਗੀ,Library,Gurmukhi,Library-10,Library
+ਲਾਇਬ੍ਰੇਰੀ ਸਮਾਂ ਬਾਰੇ ਕੋਈ ਖ਼ਬਰ ਹੈ?,Library,Gurmukhi,Library-10,Library
+ਮੈਨੂੰ ਲਾਇਬ੍ਰੇਰੀ ਸਮਾਂ ਬਾਰੇ ਜਾਣਨਾ ਹੈ,Library,Gurmukhi,Library-10,Library
+Tell me about book reservation,Library,English,Library-11,Library
+Where can I check book reservation?,Library,English,Library-11,Library
+Any update on book reservation?,Library,English,Library-11,Library
+I need help with book reservation,Library,English,Library-11,Library
+book reservation baare dasso,Library,Mixed,Library-11,Library
+book reservation da ki scene aa?,Library,Mixed,Library-11,Library
+book reservation di info kithon milu?,Library,Mixed,Library-11,Library
+mainu book reservation bare daso,Library,Mixed,Library-11,Library
+ਕਿਤਾਬ ਬੁਕਿੰਗ ਬਾਰੇ ਦੱਸੋ,Library,Gurmukhi,Library-11,Library
+ਕਿਤਾਬ ਬੁਕਿੰਗ ਦੀ ਜਾਣਕਾਰੀ ਕਿੱਥੋਂ ਮਿਲੇਗੀ,Library,Gurmukhi,Library-11,Library
+ਕਿਤਾਬ ਬੁਕਿੰਗ ਬਾਰੇ ਕੋਈ ਖ਼ਬਰ ਹੈ?,Library,Gurmukhi,Library-11,Library
+ਮੈਨੂੰ ਕਿਤਾਬ ਬੁਕਿੰਗ ਬਾਰੇ ਜਾਣਨਾ ਹੈ,Library,Gurmukhi,Library-11,Library
+Tell me about club auditions,Societies,English,Societies-10,Societies
+Where can I check club auditions?,Societies,English,Societies-10,Societies
+Any update on club auditions?,Societies,English,Societies-10,Societies
+I need help with club auditions,Societies,English,Societies-10,Societies
+club auditions baare dasso,Societies,Mixed,Societies-10,Societies
+club auditions da ki scene aa?,Societies,Mixed,Societies-10,Societies
+club auditions di info kithon milu?,Societies,Mixed,Societies-10,Societies
+mainu club auditions bare daso,Societies,Mixed,Societies-10,Societies
+ਕਲੱਬ ਆਡੀਸ਼ਨ ਬਾਰੇ ਦੱਸੋ,Societies,Gurmukhi,Societies-10,Societies
+ਕਲੱਬ ਆਡੀਸ਼ਨ ਦੀ ਜਾਣਕਾਰੀ ਕਿੱਥੋਂ ਮਿਲੇਗੀ,Societies,Gurmukhi,Societies-10,Societies
+ਕਲੱਬ ਆਡੀਸ਼ਨ ਬਾਰੇ ਕੋਈ ਖ਼ਬਰ ਹੈ?,Societies,Gurmukhi,Societies-10,Societies
+ਮੈਨੂੰ ਕਲੱਬ ਆਡੀਸ਼ਨ ਬਾਰੇ ਜਾਣਨਾ ਹੈ,Societies,Gurmukhi,Societies-10,Societies
+Tell me about society events,Societies,English,Societies-11,Societies
+Where can I check society events?,Societies,English,Societies-11,Societies
+Any update on society events?,Societies,English,Societies-11,Societies
+I need help with society events,Societies,English,Societies-11,Societies
+society events baare dasso,Societies,Mixed,Societies-11,Societies
+society events da ki scene aa?,Societies,Mixed,Societies-11,Societies
+society events di info kithon milu?,Societies,Mixed,Societies-11,Societies
+mainu society events bare daso,Societies,Mixed,Societies-11,Societies
+ਸੁਸਾਇਟੀ ਸਮਾਗਮ ਬਾਰੇ ਦੱਸੋ,Societies,Gurmukhi,Societies-11,Societies
+ਸੁਸਾਇਟੀ ਸਮਾਗਮ ਦੀ ਜਾਣਕਾਰੀ ਕਿੱਥੋਂ ਮਿਲੇਗੀ,Societies,Gurmukhi,Societies-11,Societies
+ਸੁਸਾਇਟੀ ਸਮਾਗਮ ਬਾਰੇ ਕੋਈ ਖ਼ਬਰ ਹੈ?,Societies,Gurmukhi,Societies-11,Societies
+ਮੈਨੂੰ ਸੁਸਾਇਟੀ ਸਮਾਗਮ ਬਾਰੇ ਜਾਣਨਾ ਹੈ,Societies,Gurmukhi,Societies-11,Societies
+Tell me about TICC contact,Support,English,Support-10,Support
+Where can I check TICC contact?,Support,English,Support-10,Support
+Any update on TICC contact?,Support,English,Support-10,Admissions
+I need help with TICC contact,Support,English,Support-10,Support
+TICC contact baare dasso,Support,Mixed,Support-10,Support
+TICC contact da ki scene aa?,Support,Mixed,Support-10,Support
+TICC contact di info kithon milu?,Support,Mixed,Support-10,Admissions
+mainu TICC contact bare daso,Support,Mixed,Support-10,Support
+ਟੀਆਈਸੀਸੀ ਸੰਪਰਕ ਬਾਰੇ ਦੱਸੋ,Support,Gurmukhi,Support-10,Support
+ਟੀਆਈਸੀਸੀ ਸੰਪਰਕ ਦੀ ਜਾਣਕਾਰੀ ਕਿੱਥੋਂ ਮਿਲੇਗੀ,Support,Gurmukhi,Support-10,Support
+ਟੀਆਈਸੀਸੀ ਸੰਪਰਕ ਬਾਰੇ ਕੋਈ ਖ਼ਬਰ ਹੈ?,Support,Gurmukhi,Support-10,Support
+ਮੈਨੂੰ ਟੀਆਈਸੀਸੀ ਸੰਪਰਕ ਬਾਰੇ ਜਾਣਨਾ ਹੈ,Support,Gurmukhi,Support-10,Support
+Tell me about counselling booking,Support,English,Support-11,Support
+Where can I check counselling booking?,Support,English,Support-11,Support
+Any update on counselling booking?,Support,English,Support-11,Support
+I need help with counselling booking,Support,English,Support-11,Support
+counselling booking baare dasso,Support,Mixed,Support-11,Support
+counselling booking da ki scene aa?,Support,Mixed,Support-11,Support
+counselling booking di info kithon milu?,Support,Mixed,Support-11,Support
+mainu counselling booking bare daso,Support,Mixed,Support-11,Support
+ਕਾਊਂਸਲਿੰਗ ਬੁਕਿੰਗ ਬਾਰੇ ਦੱਸੋ,Support,Gurmukhi,Support-11,Support
+ਕਾਊਂਸਲਿੰਗ ਬੁਕਿੰਗ ਦੀ ਜਾਣਕਾਰੀ ਕਿੱਥੋਂ ਮਿਲੇਗੀ,Support,Gurmukhi,Support-11,Support
+ਕਾਊਂਸਲਿੰਗ ਬੁਕਿੰਗ ਬਾਰੇ ਕੋਈ ਖ਼ਬਰ ਹੈ?,Support,Gurmukhi,Support-11,Support
+ਮੈਨੂੰ ਕਾਊਂਸਲਿੰਗ ਬੁਕਿੰਗ ਬਾਰੇ ਜਾਣਨਾ ਹੈ,Support,Gurmukhi,Support-11,Support

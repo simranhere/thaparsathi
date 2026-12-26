@@ -1,0 +1,31 @@
+label,query,predicted,margin,response
+Academics,How many credits do I need this semester,Academics,1.8907831546726825,Academics
+Academics,mera elective badal sakda aa,Academics,2.923902151517872,Academics
+Academics,ਮੇਰੀ ਕਲਾਸ ਕਦੋਂ ਲੱਗੇਗੀ,Academics,0.7788883156759283,Academics
+Admissions,Can I get in without JEE,Fees,0.2673512950221806,Clarify
+Admissions,admission layi kehde documents chahide ne,Admissions,6.89837744495091,Admissions
+Admissions,ਦਾਖਲੇ ਲਈ ਅਰਜ਼ੀ ਕਦੋਂ ਦੇਣੀ ਹੈ,Admissions,2.2900268672543547,Admissions
+Attendance,I was marked absent even though I was there,Placements,0.1838042574603307,Clarify
+Attendance,meri attendence 70 aa ki kara,Attendance,4.045034538058104,Attendance
+Attendance,ਕੀ ਮੇਰੀ ਹਾਜ਼ਰੀ ਪੂਰੀ ਹੈ,Attendance,4.005852372651447,Attendance
+Exams,When will my MST start,Exams,1.768285122454845,Exams
+Exams,kal paper kehde room ch aa,Hostel,2.5816822769938312,Hostel
+Exams,ਪੇਪਰ ਦੁਬਾਰਾ ਕਿਵੇਂ ਚੈੱਕ ਕਰਵਾਵਾਂ,Exams,0.9487100084982885,Exams
+Fees,Can I pay in two instalments,Admissions,0.743135428083562,Admissions
+Fees,scholarship kive milegi,Fees,4.417812280038682,Fees
+Fees,ਫੀਸ ਕਦੋਂ ਭਰਨੀ ਹੈ,Fees,1.5735509139683508,Fees
+Hostel,Can I swap rooms with my friend,Hostel,1.810821704483999,Hostel
+Hostel,hostel di fees kinni aa,Hostel,4.708364283190839,Hostel
+Hostel,ਮੈੱਸ ਵਿੱਚ ਅੱਜ ਕੀ ਬਣਿਆ,Hostel,1.1579048015076232,Hostel
+Library,Can I keep a borrowed book for another week,Library,1.89760797960367,Library
+Library,library sunday nu khuldi aa,Library,6.028859463164231,Library
+Library,ਕਿਤਾਬ ਦੇਰ ਨਾਲ ਦਿੱਤੀ ਤਾਂ ਕੀ ਹੋਵੇਗਾ,Library,2.6495887149213146,Library
+Placements,Which companies hire ENC students,Societies,0.6972137522959159,Societies
+Placements,internship layi cgpa kinni chahidi aa,Placements,2.8674365467477543,Placements
+Placements,ਕੈਂਪਸ ਵਿੱਚ ਕਿਹੜੀ ਕੰਪਨੀ ਆ ਰਹੀ ਹੈ,Placements,2.436672006641494,Placements
+Societies,How do I join the debate club,Societies,2.5749002389061744,Societies
+Societies,frosh recruitment kdo shuru honi,Placements,0.6883240886739586,Placements
+Societies,ਕੀ ਮੈਂ ਦੋ ਕਲੱਬਾਂ ਵਿੱਚ ਸ਼ਾਮਲ ਹੋ ਸਕਦਾ ਹਾਂ,Societies,1.2974940396151915,Societies
+Support,Is there someone I can talk to about stress,Support,1.8231432736546935,Support
+Support,TICC naal gal kive kara,Support,2.1934849762340463,Support
+Support,ਮੈਨੂੰ ਸਲਾਹਕਾਰ ਨਾਲ ਗੱਲ ਕਰਨੀ ਹੈ,Support,1.5401975631483893,Support
