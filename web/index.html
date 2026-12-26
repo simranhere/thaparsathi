@@ -1,36 +1,47 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="theme-color" content="#aa1526"><title>ThaparSathi | TIET campus guide</title>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#a61925">
+<title>ThaparSathi | Student guide to TIET, Patiala</title>
 <link rel="stylesheet" href="/web/style.css">
 </head>
-<body>
+<body id="top">
 <div class="utility"><div class="wrap row">
-<span id="banner">TIET &nbsp; / &nbsp; PATIALA</span>
-<a href="#team">Lead developer &nbsp; <strong>Prabhsimran Singh</strong></a>
+<span id="banner">Patiala, Punjab</span>
+<div class="external"><a href="https://www.thapar.edu/" target="_blank" rel="noopener">TIET website ↗</a><a href="https://portal.thapar.edu/" target="_blank" rel="noopener">Institute portal ↗</a><a href="https://cl.thapar.edu/" target="_blank" rel="noopener">Central library ↗</a></div>
 </div></div>
-<header><nav class="wrap">
-<a href="#ask" class="logo" aria-label="ThaparSathi home">
-<svg viewBox="0 0 46 46" width="45" height="45" aria-hidden="true"><path fill="#ad1527" d="M1 1h44v34H27L15 45V35H1z"/><path fill="white" d="M8 9h30v5H26v15h-6V14H8z"/><path fill="#f6ae87" d="M8 17h8v12H8zm22 0h8v12h-8z"/></svg>
-<span>Thapar<b>Sathi</b></span></a>
-<div class="links"><a href="#ask" class="here">Ask Sathi</a><a href="#directory">Campus services</a><a href="#lab">Model lab</a><a href="#saved">Saved <span id="count">0</span></a></div>
-<button class="primary" id="donate">Contribute <span aria-hidden="true">↗</span></button>
+<header><nav class="wrap" aria-label="Primary">
+<a href="#top" class="wordmark" aria-label="ThaparSathi home">Thapar<i>Sathi</i></a>
+<div class="links">
+<a href="#ask" class="here">Ask Sathi</a><a href="#directory">Campus services</a><a href="#lab">Model lab</a>
+<a href="#saved"><svg viewBox="0 0 16 20" width="13" height="16" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M2 2h12v16l-6-4-6 4z"/></svg>Saved <span id="count">0</span></a>
+</div>
+<button class="primary" id="donate">Contribute a question</button>
 </nav></header>
 <main>
 <section id="ask">
-<div class="wrap hero">
+<div class="hero">
 <div class="intro">
-<div class="eyebrow">Student helpdesk &nbsp; / &nbsp; <span lang="pa">ਸਤ ਸ੍ਰੀ ਅਕਾਲ</span></div>
-<h1>How can we <em>help?</em></h1>
-<p>Ask about life at Thapar in English, Punjabi or both. Find the campus service you need and its TIET link.</p>
-<form id="askform">
-<svg aria-hidden="true" width="23" height="23" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="10" cy="10" r="7"/><path d="m15 15 6 6"/></svg>
-<input id="question" required maxlength="350" aria-label="Campus question" placeholder="Hostel di fees kinni aa?" autocomplete="off">
-<button class="primary" id="submit">Ask Sathi →</button></form>
-<div class="samples"><span>Try</span><button>When is my MST?</button><button lang="pa">ਲਾਇਬ੍ਰੇਰੀ ਦਾ ਸਮਾਂ</button><button>TICC appointment</button></div>
-<small>Please leave out names, roll numbers and other personal details.</small>
-</div></div></section>
+<div class="greet" lang="pa">ਸਤ ਸ੍ਰੀ ਅਕਾਲ</div>
+<h1>Ask <i>ThaparSathi</i></h1>
+<p>Find the right office, service or notice at Thapar. <br>Ask in English, Punjabi or a mix of both.</p>
+<form id="askform" role="search">
+<svg width="23" height="23" viewBox="0 0 24 24" stroke-width="1.8" fill="none" stroke="currentColor" aria-hidden="true"><circle cx="10" cy="10" r="7"/><path d="m15 15 6 6"/></svg>
+<input id="question" title="Please omit personal details" aria-label="Campus question" maxlength="350" required autocomplete="off" placeholder="What would you like to know?">
+<button id="submit" class="primary">Ask Sathi →</button>
+</form>
+<div class="samples"><span>Try</span><button>Hostel di fees kinni aa?</button><button lang="pa">ਲਾਇਬ੍ਰੇਰੀ ਦਾ ਸਮਾਂ</button><button>When is my MST?</button></div>
+</div>
+<figure id="gallery" aria-label="Thapar campus photographs">
+<img id="photo" src="/web/photos/campus.jpg" alt="Red sandstone buildings at the Learning Laboratory, TIET Patiala">
+<figcaption>
+<div aria-live="polite"><span id="place">Learning Laboratory</span>
+<a id="credit" href="https://volzero.com/articles/view/thapar-university-by-designplus-architecture-and-mccullough-mulvin-architects" target="_blank" rel="noopener">Christian Richters · Volume Zero ↗</a></div>
+<div class="controls"><button id="prev" aria-label="Previous campus photo">←</button><span id="position">1 / 3</span><button id="next" aria-label="Next campus photo">→</button></div>
+</figcaption>
+</figure>
+</div></section>
 <div class="wrap">
 <article id="answer" aria-live="polite" tabindex="-1" hidden>
 <div class="row"><span class="eyebrow" id="kind"></span><button id="reset">Close ×</button></div>
@@ -43,8 +54,10 @@
 <div class="row" id="vote"><small>Was this helpful?</small><button data-vote="yes">Yes</button><button data-vote="no">No</button></div>
 </article></div>
 <section id="directory" class="wrap block">
-<div class="eyebrow">Directory</div>
-<div class="row heading"><h2>Campus services</h2><input id="filter" type="search" aria-label="Search directory" placeholder="Search services…"></div>
+<div class="directory-intro"><h2>Campus services</h2>
+<p>Choose a service for guidance and a link to the relevant TIET page.</p>
+<input id="filter" type="search" aria-label="Search directory" placeholder="Search services">
+</div>
 <div id="cards" class="grid"></div>
 </section>
 <section id="saved" class="wrap block" hidden>
@@ -54,18 +67,14 @@
 <section id="lab" class="wrap block">
 <div class="eyebrow">UCS551 &nbsp; / &nbsp; Conversational AI</div>
 <div class="row heading"><h2>Model lab</h2><a href="/report" id="pdf" target="_blank" rel="noopener">Read the report ↗</a></div>
-<p>Compare classifiers on the same 240 synthetic test questions. The assistant uses character TF-IDF and multinomial Naive Bayes. Scores measure how well each model predicts the topic before clarification.</p>
+<p>All 50 experiments use the same 240 synthetic test questions. The highlighted row shows the Naive Bayes model used to route your question.</p>
 <div class="lab">
 <div class="row"><label for="sort">Rank experiments by</label><select id="sort"><option value="val_f1">Validation F1</option><option value="macro_f1">Test macro F1</option><option value="accuracy">Test accuracy</option><option value="train_s">Training time</option></select></div>
 <div class="scroll"><table><thead><tr><th>Model</th><th>Val F1</th><th>Test F1</th><th>Accuracy</th><th>Fit time</th></tr></thead><tbody id="runs"></tbody></table></div>
 <button id="more">View all experiments ↓</button>
 </div></section>
 </main>
-<footer id="team"><div class="wrap team">
-<div><div class="eyebrow">Lead developer</div><strong>Prabhsimran Singh</strong></div>
-<div><div class="eyebrow">Project contributors</div><span>Himashu Saini &nbsp; · &nbsp; Vanshiv Jasuja</span></div>
-<a href="#ask">Back to top ↑</a></div>
-<div class="wrap row bottom"><span>ThaparSathi &nbsp; / &nbsp; Student-built campus guide</span><a href="https://www.thapar.edu/" target="_blank" rel="noopener">TIET website ↗</a></div></footer>
+<footer><div class="wrap credits"><span>Prabhsimran Singh</span><span>Himashu Saini</span><span>Vanshiv Jasuja</span></div></footer>
 <dialog id="formbox" aria-label="Contribute a question"><form id="survey">
 <div class="row"><h2>Contribute a question</h2><button type="button" id="close" aria-label="Close">✕</button></div>
 <p>Help evaluate the classifier. Enter an original question without names, IDs, health details or contact information.</p>

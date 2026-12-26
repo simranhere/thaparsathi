@@ -47,7 +47,7 @@ function reveal(){
 }
 async function ask(q){
  if(!q.trim()||el('submit').disabled)return;
- el('question').value=q;el('submit').disabled=true;el('submit').textContent='Thinking…';
+ el('question').value=q;el('submit').disabled=true;el('submit').textContent='Searching…';
  try{
   const r=await api('ask',{question:q});
   show(q,r.topic,r.topic?'Suggested service':'Clarification',r.choices);
@@ -56,24 +56,6 @@ async function ask(q){
   reveal();
  }catch(e){notify(e.message)}
  finally{el('submit').disabled=false;el('submit').textContent='Ask Sathi →'}
-}
-const drawings={
- Hostel:'M2 19V5m20 14V9H10v7m-8 0h20M2 9h5v4H2',
- Fees:'M3 5h17v15H3zM3 5l14-3v3m4 5h-7v5h7zm-5 2.5h.5',
- Academics:'M2 9l10-6 10 6-10 6zm4 3v6q6 5 12 0v-6m4-3v8',
- Attendance:'M8 5H4v16h16V5h-4M8 3h8v4H8zM8 14l3 3 5-6',
- Exams:'M3 5h18v16H3zM7 3v4m10-4v4M3 10h18M7 14h2m4 0h3M7 17h2',
- Library:'M2 5q5-2 10 1 5-3 10-1v14q-5-2-10 1-5-3-10-1zM12 6v14',
- Societies:'M9 11a4 4 0 1 0 0-8 4 4 0 1 0 0 8M2 21v-2a7 6 0 0 1 14 0v2m0-17a4 4 0 0 1 0 7m2 3q4 1 4 7',
- Placements:'M2 7h20v14H2zM8 7V3h8v4M2 12l10 2 10-2m-10 0v4',
- Support:'M12 21 3 12C-2 4 8 0 12 7c4-7 14-3 9 5z',
- Admissions:'M13 3h8v18h-8M2 12h14m-6-6 6 6-6 6'
-};
-function serviceIcon(key){
- const svg=document.createElementNS('http://www.w3.org/2000/svg','svg');
- const path=document.createElementNS(svg.namespaceURI,'path');
- svg.setAttribute('viewBox','0 0 24 24');svg.setAttribute('aria-hidden','true');
- path.setAttribute('d',drawings[key]);svg.append(path);return svg;
 }
 const descriptions={
  Hostel:'Rooms, allotments and mess',Fees:'Payments and scholarships',Academics:'Credits, electives and classes',Attendance:'Absences and corrections',Exams:'MST, EST and results',Library:'Books and opening hours',Societies:'Clubs and campus events',Placements:'Internships and recruitment',Support:'TICC and counselling',Admissions:'Applications and eligibility'
@@ -84,7 +66,7 @@ function renderCards(){
  Object.keys(descriptions).forEach((key,i)=>{
   if(!(key+' '+descriptions[key]+' '+guide[key][1]).toLowerCase().includes(search))return;
   const card=node('button','','card');
-  card.append(serviceIcon(key),node('span','↗','arrow'),node('strong',key),node('small',descriptions[key]));
+  card.append(node('span','↗','arrow'),node('strong',key),node('small',descriptions[key]));
   card.onclick=()=>{el('question').value='';show(descriptions[key],key,'Directory');reveal()};
   el('cards').append(card);
  });
@@ -109,7 +91,11 @@ function renderLab(){
  const rows=[...metrics].sort((a,b)=>(a[sort]-b[sort])*(sort==='train_s'?1:-1));
  for(const r of rows.slice(0,all?rows.length:6)){
   const tr=node('tr','',r.model==='NB_Char'?'active':'');
-  for(const value of [r.model,Number(r.val_f1).toFixed(3),Number(r.macro_f1).toFixed(3),(r.accuracy*100).toFixed(1)+'%',Number(r.train_s).toFixed(3)+' s'])tr.append(node('td',value));
+  const [method,encoding,selection]=r.model.split('_');
+  const tag={NB:'Naive Bayes',KNN:'KNN',Tree:'Decision tree',Forest:'Random forest'}[method];
+  const feature={Char:'Character TF-IDF',Word:'Word TF-IDF',BoW:'Word counts'}[encoding];
+  const name=tag?tag+' · '+feature+(selection?' · χ²':''): 'DNN · '+r.model.replace(/^batch/,'Batch size ').replace(/^depth/,'Depth ').replace(/^lr/,'Learning rate ').replace(/^Mini$/,'Mini-batch').replace(/^Early$/,'Early stopping');
+  for(const value of [name,Number(r.val_f1).toFixed(3),Number(r.macro_f1).toFixed(3),(r.accuracy*100).toFixed(1)+'%',Number(r.train_s).toFixed(3)+' s'])tr.append(node('td',value));
   el('runs').append(tr);
  }
  el('more').textContent=all?'Show fewer ↑':'View all '+rows.length+' experiments ↓';
@@ -163,3 +149,21 @@ async function init(){
 }
 window.addEventListener('unhandledrejection',e=>notify(e.reason.message||'Please try again.'));
 init().catch(()=>notify('Could not connect to ThaparSathi. Please reload the page.'));
+
+const architect='https://mcculloughmulvin.com/projects/thapar-university-learning-centre';
+const slides=[
+ ['/web/photos/campus.jpg','Learning Laboratory','Red sandstone buildings at the Learning Laboratory, TIET Patiala','Christian Richters · Volume Zero ↗','https://volzero.com/articles/view/thapar-university-by-designplus-architecture-and-mccullough-mulvin-architects'],
+ ['/web/photos/steps.jpg','Open-air amphitheatre','Students seated on the steps at Thapar’s Learning Laboratory','McCullough Mulvin Architects ↗',architect],
+ ['/web/photos/library.jpg','Central Library','Reading areas and bookshelves around the library atrium','McCullough Mulvin Architects ↗',architect]
+];
+let photoIndex=0;
+function movePhoto(step){
+ photoIndex=(photoIndex+step+slides.length)%slides.length;
+ const [src,title,alt,credit,url]=slides[photoIndex];
+ el('photo').src=src; el('photo').alt=alt;
+ el('place').textContent=title;
+ el('credit').textContent=credit;el('credit').href=url;
+ el('position').textContent=(photoIndex+1)+' / '+slides.length;
+}
+el('next').onclick=()=>movePhoto(1);
+el('prev').onclick=()=>movePhoto(-1);
