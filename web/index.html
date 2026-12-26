@@ -2,39 +2,49 @@
 <html lang="en">
 <head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
-<title>ThaparSathi · Campus companion</title>
-<link rel="stylesheet" href="/web/atelier.css">
+<meta name="theme-color" content="#aa1526"><title>ThaparSathi | TIET campus guide</title>
 <link rel="stylesheet" href="/web/style.css">
 </head>
-<body class="weave">
-<div class="ribbon gold-grad" id="banner">✧ &nbsp; Student-built campus guide &nbsp; · &nbsp; TIET, Patiala &nbsp; ✧</div>
-<header><nav class="wrap"><a href="#" class="logo"><svg width="34" height="34" viewBox="0 0 36 36" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M3 12Q12 10 18 16Q24 10 33 12V29Q24 26 18 32Q12 26 3 29ZM18 16V32M18 1Q18 8 25 8Q18 8 18 15Q18 8 11 8Q18 8 18 1Z"/></svg>ThaparSathi</a>
-<div class="links"><a href="#ask">Ask Sathi</a><a href="#directory">Directory</a><a href="#lab">Model lab</a><a href="#saved">Saved <span id="count">0</span></a></div>
-<button class="gold-grad" id="donate">Contribute ↗</button></nav></header>
+<body>
+<div class="utility"><div class="wrap row">
+<span id="banner">TIET &nbsp; / &nbsp; PATIALA</span>
+<a href="#team">Lead developer &nbsp; <strong>Prabhsimran Singh</strong></a>
+</div></div>
+<header><nav class="wrap">
+<a href="#ask" class="logo" aria-label="ThaparSathi home">
+<svg viewBox="0 0 46 46" width="45" height="45" aria-hidden="true"><path fill="#ad1527" d="M1 1h44v34H27L15 45V35H1z"/><path fill="white" d="M8 9h30v5H26v15h-6V14H8z"/><path fill="#f6ae87" d="M8 17h8v12H8zm22 0h8v12h-8z"/></svg>
+<span>Thapar<b>Sathi</b></span></a>
+<div class="links"><a href="#ask" class="here">Ask Sathi</a><a href="#directory">Campus services</a><a href="#lab">Model lab</a><a href="#saved">Saved <span id="count">0</span></a></div>
+<button class="primary" id="donate">Contribute <span aria-hidden="true">↗</span></button>
+</nav></header>
 <main>
-<section id="ask" class="hero-banner">
+<section id="ask">
 <div class="wrap hero">
-<div><div class="script">ਸਤ ਸ੍ਰੀ ਅਕਾਲ, Thapar!</div>
-<h1>Campus questions,<br>in your <em>own words.</em></h1>
-<p>From hostel allotments to exam dates, find the right campus service. Ask in English, Punjabi or a little of both.</p>
-<form id="askform"><input id="question" required maxlength="350" aria-label="Campus question" placeholder="Hostel di fees kinni aa?" autocomplete="off"><button class="gold-grad" id="submit">Ask Sathi &nbsp; →</button></form>
-<div class="samples"><span>Try</span><button>When is my MST?</button><button>ਲਾਇਬ੍ਰੇਰੀ ਦਾ ਸਮਾਂ</button><button>TICC appointment</button></div>
-<small>Keep personal details out of your question.</small>
-</div>
-<article class="seam" id="answer" aria-live="polite" tabindex="-1">
-<div class="row"><span class="eyebrow" id="kind">Example question</span><button id="reset">Reset ↻</button></div>
-<div id="quoted"></div><div class="divider"></div>
+<div class="intro">
+<div class="eyebrow">Student helpdesk &nbsp; / &nbsp; <span lang="pa">ਸਤ ਸ੍ਰੀ ਅਕਾਲ</span></div>
+<h1>How can we <em>help?</em></h1>
+<p>Ask about life at Thapar in English, Punjabi or both. Find the campus service you need and its TIET link.</p>
+<form id="askform">
+<svg aria-hidden="true" width="23" height="23" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="10" cy="10" r="7"/><path d="m15 15 6 6"/></svg>
+<input id="question" required maxlength="350" aria-label="Campus question" placeholder="Hostel di fees kinni aa?" autocomplete="off">
+<button class="primary" id="submit">Ask Sathi →</button></form>
+<div class="samples"><span>Try</span><button>When is my MST?</button><button lang="pa">ਲਾਇਬ੍ਰੇਰੀ ਦਾ ਸਮਾਂ</button><button>TICC appointment</button></div>
+<small>Please leave out names, roll numbers and other personal details.</small>
+</div></div></section>
+<div class="wrap">
+<article id="answer" aria-live="polite" tabindex="-1" hidden>
+<div class="row"><span class="eyebrow" id="kind"></span><button id="reset">Close ×</button></div>
+<div id="quoted"></div>
 <h2 id="topic"></h2><p id="reply"></p>
-<div class="row actions"><a id="resource" target="_blank" rel="noopener">Open TIET resource ↗</a><button id="bookmark">♡ Save</button></div>
+<div class="row actions"><a id="resource" target="_blank" rel="noopener">Open TIET resource ↗</a><button id="bookmark">Save answer</button></div>
 <div id="choices"></div>
 <details id="comparison" hidden><summary>Compare both models</summary>
 <div id="compare"></div><small>Naive Bayes routes your question. The NumPy network gives a second prediction. Both learned from synthetic examples.</small></details>
 <div class="row" id="vote"><small>Was this helpful?</small><button data-vote="yes">Yes</button><button data-vote="no">No</button></div>
-</article></div></section>
-<div class="tape"></div>
+</article></div>
 <section id="directory" class="wrap block">
-<div class="eyebrow">01 &nbsp; / &nbsp; Student services</div>
-<div class="row heading"><h2>Find your way around.</h2><input id="filter" type="search" aria-label="Search directory" placeholder="Search services…"></div>
+<div class="eyebrow">Directory</div>
+<div class="row heading"><h2>Campus services</h2><input id="filter" type="search" aria-label="Search directory" placeholder="Search services…"></div>
 <div id="cards" class="grid"></div>
 </section>
 <section id="saved" class="wrap block" hidden>
@@ -42,24 +52,28 @@
 <p>Saved for this browser. Remove an entry whenever you like.</p>
 <div class="grid" id="collection"></div></section>
 <section id="lab" class="wrap block">
-<div class="eyebrow">02 &nbsp; / &nbsp; UCS551</div>
-<div class="row heading"><h2>Inside the model lab.</h2><a href="/report" id="pdf" target="_blank" rel="noopener">Read the report ↗</a></div>
-<p>Compare classifiers on the same 240 synthetic test questions. The assistant uses character TF-IDF and multinomial Naive Bayes. Scores measure topic prediction before clarification, not the accuracy of university information.</p>
-<div class="glass lab">
+<div class="eyebrow">UCS551 &nbsp; / &nbsp; Conversational AI</div>
+<div class="row heading"><h2>Model lab</h2><a href="/report" id="pdf" target="_blank" rel="noopener">Read the report ↗</a></div>
+<p>Compare classifiers on the same 240 synthetic test questions. The assistant uses character TF-IDF and multinomial Naive Bayes. Scores measure how well each model predicts the topic before clarification.</p>
+<div class="lab">
 <div class="row"><label for="sort">Rank experiments by</label><select id="sort"><option value="val_f1">Validation F1</option><option value="macro_f1">Test macro F1</option><option value="accuracy">Test accuracy</option><option value="train_s">Training time</option></select></div>
 <div class="scroll"><table><thead><tr><th>Model</th><th>Val F1</th><th>Test F1</th><th>Accuracy</th><th>Fit time</th></tr></thead><tbody id="runs"></tbody></table></div>
 <button id="more">View all experiments ↓</button>
 </div></section>
 </main>
-<footer><div class="wrap row"><span>ThaparSathi &nbsp; · &nbsp; Unofficial student project</span><a href="#ask">Back to top ↑</a></div></footer>
-<dialog id="formbox"><form id="survey">
+<footer id="team"><div class="wrap team">
+<div><div class="eyebrow">Lead developer</div><strong>Prabhsimran Singh</strong></div>
+<div><div class="eyebrow">Project contributors</div><span>Himashu Saini &nbsp; · &nbsp; Vanhiv Jasuja</span></div>
+<a href="#ask">Back to top ↑</a></div>
+<div class="wrap row bottom"><span>ThaparSathi &nbsp; / &nbsp; Student-built campus guide</span><a href="https://www.thapar.edu/" target="_blank" rel="noopener">TIET website ↗</a></div></footer>
+<dialog id="formbox" aria-label="Contribute a question"><form id="survey">
 <div class="row"><h2>Contribute a question</h2><button type="button" id="close" aria-label="Close">✕</button></div>
 <p>Help evaluate the classifier. Enter an original question without names, IDs, health details or contact information.</p>
 <label>Question<textarea id="entry" maxlength="350" required></textarea></label>
 <label>Intended service<select id="service" required></select></label>
 <label>Language<select id="language"><option>English</option><option value="Mixed">Roman Punjabi / mixed</option><option>Gurmukhi</option></select></label>
 <label class="check"><input type="checkbox" id="consent" required>I agree to share this question and labels with the UCS551 project team and instructors. Submissions from this browser are grouped with a random code.</label>
-<button class="gold-grad">Submit question</button>
+<button class="primary">Submit question</button>
 <button type="button" id="withdraw">Withdraw this browser’s contributions</button>
 <small>Withdrawal removes data from the live database. It cannot recall earlier exports.</small>
 <div role="status" id="notice"></div></form></dialog>

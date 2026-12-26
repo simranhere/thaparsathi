@@ -18,12 +18,12 @@ async function api(path,body,method=body?'POST':'GET'){
   return items;
  }
  const r=await fetch('/api/'+path,{method,headers:{'Content-Type':'application/json'},body:body?JSON.stringify(body):undefined});
- const data=await r.json();
+ const data=await r.json().catch(()=>({detail:'The service is unavailable. Please retry.'}));
  if(!r.ok)throw new Error(typeof data.detail==='string'?data.detail:'Please check your input.');
  return data;
 }
 function show(question,topic,kind,choices=[]){
- current={question,topic};
+ current={question,topic};el('answer').hidden=false;
  el('comparison').hidden=true;
  el('comparison').open=false;
  el('kind').textContent=kind;
@@ -32,7 +32,7 @@ function show(question,topic,kind,choices=[]){
  el('reply').textContent=topic?guide[topic][1]:'Add a few details or select the closest campus service.';
  el('resource').href=topic?guide[topic][0]:'#';
  el('resource').parentElement.hidden=!topic;
- el('bookmark').textContent='♡ Save';
+ el('bookmark').textContent='Save answer';
  el('vote').hidden=!topic||preview;
  el('choices').replaceChildren();
  if(!topic)for(const key of choices.length?choices:Object.keys(guide)){
@@ -40,10 +40,10 @@ function show(question,topic,kind,choices=[]){
   btn.onclick=()=>show(question,key,'Your selection');el('choices').append(btn);
  }
 }
-function reset(){el('question').value='';show('Hostel di fees kinni aa?','Hostel','Example question')}
+function reset(){el('question').value='';el('answer').hidden=true;current=null}
 function reveal(){
  el('answer').focus({preventScroll:true});
- el('answer').scrollIntoView({block:'nearest'});
+ el('answer').scrollIntoView({block:'center'});
 }
 async function ask(q){
  if(!q.trim()||el('submit').disabled)return;
@@ -57,6 +57,24 @@ async function ask(q){
  }catch(e){notify(e.message)}
  finally{el('submit').disabled=false;el('submit').textContent='Ask Sathi →'}
 }
+const drawings={
+ Hostel:'M2 19V5m20 14V9H10v7m-8 0h20M2 9h5v4H2',
+ Fees:'M3 5h17v15H3zM3 5l14-3v3m4 5h-7v5h7zm-5 2.5h.5',
+ Academics:'M2 9l10-6 10 6-10 6zm4 3v6q6 5 12 0v-6m4-3v8',
+ Attendance:'M8 5H4v16h16V5h-4M8 3h8v4H8zM8 14l3 3 5-6',
+ Exams:'M3 5h18v16H3zM7 3v4m10-4v4M3 10h18M7 14h2m4 0h3M7 17h2',
+ Library:'M2 5q5-2 10 1 5-3 10-1v14q-5-2-10 1-5-3-10-1zM12 6v14',
+ Societies:'M9 11a4 4 0 1 0 0-8 4 4 0 1 0 0 8M2 21v-2a7 6 0 0 1 14 0v2m0-17a4 4 0 0 1 0 7m2 3q4 1 4 7',
+ Placements:'M2 7h20v14H2zM8 7V3h8v4M2 12l10 2 10-2m-10 0v4',
+ Support:'M12 21 3 12C-2 4 8 0 12 7c4-7 14-3 9 5z',
+ Admissions:'M13 3h8v18h-8M2 12h14m-6-6 6 6-6 6'
+};
+function serviceIcon(key){
+ const svg=document.createElementNS('http://www.w3.org/2000/svg','svg');
+ const path=document.createElementNS(svg.namespaceURI,'path');
+ svg.setAttribute('viewBox','0 0 24 24');svg.setAttribute('aria-hidden','true');
+ path.setAttribute('d',drawings[key]);svg.append(path);return svg;
+}
 const descriptions={
  Hostel:'Rooms, allotments and mess',Fees:'Payments and scholarships',Academics:'Credits, electives and classes',Attendance:'Absences and corrections',Exams:'MST, EST and results',Library:'Books and opening hours',Societies:'Clubs and campus events',Placements:'Internships and recruitment',Support:'TICC and counselling',Admissions:'Applications and eligibility'
 };
@@ -65,8 +83,8 @@ function renderCards(){
  el('cards').replaceChildren();
  Object.keys(descriptions).forEach((key,i)=>{
   if(!(key+' '+descriptions[key]+' '+guide[key][1]).toLowerCase().includes(search))return;
-  const card=node('button','','card glass lift');
-  card.append(node('span',String(i+1).padStart(2,'0')+'  ↗'),node('strong',key),node('small',descriptions[key]));
+  const card=node('button','','card');
+  card.append(serviceIcon(key),node('span','↗','arrow'),node('strong',key),node('small',descriptions[key]));
   card.onclick=()=>{el('question').value='';show(descriptions[key],key,'Directory');reveal()};
   el('cards').append(card);
  });
@@ -78,7 +96,7 @@ async function saved(){
  el('collection').replaceChildren();
  if(!items.length)el('collection').append(node('p','Select Save on an answer to keep it here.'));
  for(const item of items){
-  const box=node('div','','glass card');
+  const box=node('div','','card');
   const open=node('button','View answer ↗'),remove=node('button','Remove');
   open.onclick=()=>{show(item.question,item.topic,'Saved answer');reveal()};
   remove.onclick=async()=>{await api('saved/'+item.id,null,'DELETE');await saved();notify('Answer removed')};
@@ -107,7 +125,7 @@ async function init(){
  for(const key of Object.keys(guide))el('service').append(node('option',key));
  el('askform').onsubmit=e=>{e.preventDefault();ask(el('question').value)};
  document.querySelectorAll('.samples button').forEach(b=>b.onclick=()=>ask(b.textContent));
- el('reset').onclick=reset;
+ el('reset').onclick=()=>{reset();el('question').focus()};
  el('bookmark').onclick=async()=>{
   const item=current;await api('saved',item);
   if(item===current)el('bookmark').textContent='✓ Saved';
@@ -116,6 +134,9 @@ async function init(){
  document.querySelectorAll('[data-vote]').forEach(b=>b.onclick=async()=>{
   await api('feedback',{topic:current.topic,helpful:b.dataset.vote==='yes'});notify('Feedback recorded');
  });
+ document.querySelectorAll('.links a').forEach(link=>link.addEventListener('click',()=>{
+  document.querySelectorAll('.links a').forEach(a=>a.classList.toggle('here',a===link));
+ }));
  el('filter').oninput=renderCards;el('sort').onchange=renderLab;
  el('more').onclick=()=>{all=!all;renderLab()};
  el('donate').onclick=()=>{
@@ -141,4 +162,4 @@ async function init(){
  if(location.hash==='#saved')el('saved').scrollIntoView();
 }
 window.addEventListener('unhandledrejection',e=>notify(e.reason.message||'Please try again.'));
-init().catch(()=>notify('Could not load the app. Start the server and reload.'));
+init().catch(()=>notify('Could not connect to ThaparSathi. Please reload the page.'));
